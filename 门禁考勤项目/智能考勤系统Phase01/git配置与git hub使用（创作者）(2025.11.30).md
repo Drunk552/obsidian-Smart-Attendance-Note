@@ -62,7 +62,7 @@ CMakeFiles/
 cmake_install.cmake
 Makefile
 ```
-![[Pasted image 20251130220934.png]]
+![](assets/git配置与git%20hub使用（创作者）(2025.11.30)/file-20251201164420461.png)
 ==^ 表示键盘的ctrl键，比如^ Exit就表示按下键盘的ctrl键加x键表示Exit==
 
 #第三阶段：执行 Git Flow 分支模型

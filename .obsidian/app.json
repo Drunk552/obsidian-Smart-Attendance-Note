@@ -1,4 +1,6 @@
 {
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative",
   "pdfExportSettings": {
     "pageSize": "Letter",
     "landscape": false,
